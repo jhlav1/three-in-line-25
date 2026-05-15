@@ -45,7 +45,7 @@ public class Player {
                 }
             }
 
-            // Spelet är över – fråga om ny omgång
+            // Spelet är över – fråga om ny omgång - game is over
             System.out.print("Vill du spela igen? (j/n): ");
             String answer = scanner.nextLine().trim().toLowerCase();
             if (!answer.equals("j") && !answer.equals("ja")) {

@@ -108,7 +108,7 @@ public class Gaming {
 
         }
     }
-    // player number 1 movement
+    // player number 1 movement - Check player nummer 1
     public static void player1(char[][] board, Scanner input) {
         String userInput;
         while(true) {
